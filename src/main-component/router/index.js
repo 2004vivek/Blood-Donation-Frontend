@@ -37,33 +37,33 @@ const AllRoute = () => {
       <BrowserRouter>
         <Routes>
           
-          <Route path="/blooddonation" element={<HomePage4 />} />
-          <Route path="/blooddonation/home" element={<HomePage4 />} />
-          <Route path="/blooddonation/home-2" element={<HomePage2 />} />
-          <Route path="/blooddonation/home-3" element={<HomePage3 />} />
-          <Route path="/blooddonation/home-4" element={<HomePage4 />} />
-          <Route path="/blooddonation/stats" element={<StatisticsPage />} />
-          <Route path="/blooddonation/gallery" element = {<Gallery />} /> 
-          <Route path="/blooddonation/about" element={<AboutUsPage />} />
-          <Route path="/blooddonation/donation-listing" element={<DonationListing />} />
-          <Route path="/blooddonation/donation-details/:slug" element={<DonationSinglePage />} />
-          <Route path="/blooddonation/story-details/:slug" element={<StorySinglePage />} />
-          <Route path="/blooddonation/events" element={<MyEventPage />} />
-          <Route path="/blooddonation/event-single/:slug" element={<EventSinglePage />} />
-          <Route path="/blooddonation/volunteers" element={<TeamPage />} />
-          <Route path="/blooddonation/team-single/:slug" element={<TeamSinglePage />} />
-          <Route path="/blooddonation/products" element={<ShopPage />} />
-          <Route path="/blooddonation/product-single/:slug" element={<ProductSinglePage />} />
-          <Route path="/blooddonation/cart" element={<CartPage />} />
-          <Route path="/blooddonation/checkout" element={<CheckoutPage />} />
-          <Route path="/blooddonation/blog" element={<BlogPage />} />
-          <Route path="/blooddonation/service" element={<ServicePage />} />
-          <Route path="/blooddonation/service-single/:slug" element={<ServiceSinglePage />} />
-          <Route path="/blooddonation/contact" element={<ContactPage />} />
-          <Route path="/blooddonation/blog-details/:slug" element={<BlogDetails />} />
-          <Route path="/blooddonation/live-counts" element={<LiveCounts />} />
-          <Route path="/blooddonation/register" element={<Registration />} />
-          <Route path="/blooddonation/myTeamPage" element={<MyTeamPage />} />
+          <Route path="/" element={<HomePage4 />} />
+          <Route path="/home" element={<HomePage4 />} />
+          <Route path="/home-2" element={<HomePage2 />} />
+          <Route path="/home-3" element={<HomePage3 />} />
+          <Route path="/home-4" element={<HomePage4 />} />
+          <Route path="/stats" element={<StatisticsPage />} />
+          <Route path="/gallery" element = {<Gallery />} /> 
+          <Route path="/about" element={<AboutUsPage />} />
+          <Route path="/donation-listing" element={<DonationListing />} />
+          <Route path="/donation-details/:slug" element={<DonationSinglePage />} />
+          <Route path="/story-details/:slug" element={<StorySinglePage />} />
+          <Route path="/events" element={<MyEventPage />} />
+          <Route path="/event-single/:slug" element={<EventSinglePage />} />
+          <Route path="/volunteers" element={<TeamPage />} />
+          <Route path="/team-single/:slug" element={<TeamSinglePage />} />
+          <Route path="/products" element={<ShopPage />} />
+          <Route path="/product-single/:slug" element={<ProductSinglePage />} />
+          <Route path="/cart" element={<CartPage />} />
+          <Route path="/checkout" element={<CheckoutPage />} />
+          <Route path="/blog" element={<BlogPage />} />
+          <Route path="/service" element={<ServicePage />} />
+          <Route path="/service-single/:slug" element={<ServiceSinglePage />} />
+          <Route path="/contact" element={<ContactPage />} />
+          <Route path="/blog-details/:slug" element={<BlogDetails />} />
+          <Route path="/live-counts" element={<LiveCounts />} />
+          <Route path="/register" element={<Registration />} />
+          <Route path="/myTeamPage" element={<MyTeamPage />} />
 
         </Routes>
       </BrowserRouter>
