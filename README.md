@@ -1,70 +1,51 @@
-# Getting Started with Create React App
+# Blood Donation Application
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A comprehensive web application for managing blood donation campaigns, donor registrations, and real-time statistics. Built with React.js and designed to connect donors with those in need, ensuring blood reaches patients swiftly and saves lives.
 
-## Available Scripts
+## 🖼️ Application Screenshots
 
-In the project directory, you can run:
+### Homepage
+![Homepage](images/homepage.png)
+*Clean, modern homepage with "GIVE THE GIFT OF LIFE" slogan, navigation bar, and prominent blood drop icon with medical cross symbol*
 
-### `npm start`
+### Impact Statistics Dashboard
+![Impact Statistics](images/impact-statistics.png)
+*Real-time statistics showing 1,281+ donors, 12 blood camps, 16K+ lives saved, and 1,281+ blood units collected in an interactive 2x2 grid layout*
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### Live Analytics & College-wise Statistics
+![Live Analytics](images/live-analytics.png)
+*Real-time live count (1276) and college-wise bar chart showing donation distribution across 14+ colleges including ACET (~500), AUS (~400), and others*
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### Pre-Registration Form
+![Registration Form](images/registration-form.png)
+*Comprehensive pre-registration form with fields for name, roll number, college selection, phone number with OTP verification, and event integration*
 
-### `npm test`
+### Developer Community Team
+![Developer Team](images/developer-team.png)
+*Professional team showcase featuring 7 team members with contact information, LinkedIn, Email, and GitHub integration*
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
 
-### `npm run build`
+## 🚀 Deployment
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### Vercel Deployment
+1. Connect your GitHub repository to Vercel
+2. Configure environment variables
+3. Deploy automatically on push to main branch
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 📞 Support
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+For technical support or questions:
+- **Email**: [vks7633a@gmail.com]
+- **GitHub Issues**: Report bugs and feature requests
+- **Documentation**: Check the wiki for detailed guides
 
-### `npm run eject`
+## 🙏 Acknowledgments
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+- **Blood Donation Community**: For the noble cause
+- **Development Team**: For building this impactful application
+- **Open Source Contributors**: For the libraries and tools used
+- **Medical Professionals**: For guidance and support
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+---
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+**Made with ❤️ for saving lives through blood donation**
