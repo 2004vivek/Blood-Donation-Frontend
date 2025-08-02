@@ -135,7 +135,7 @@ const DonationListing = (props) => {
 
                                         <div className="col-12">
                                             <div className="sectionButton text-center pt-15">
-                                                <Link onClick={ClickHandler} className="btn btn--styleOne btn--primary it-btn" to="/blooddonation/volunteers">
+                                                <Link onClick={ClickHandler} className="btn btn--styleOne btn--primary it-btn" to="/volunteers">
                                                     <span className="btn__text">see all Volunteers</span>
                                                     <i className="fa-solid fa-heart btn__icon"></i>
                                                     <span className="it-btn__inner">

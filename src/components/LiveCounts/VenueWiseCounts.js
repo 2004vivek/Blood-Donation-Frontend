@@ -35,7 +35,7 @@ function VenueWiseCounts() {
 
   };
 
-  const baseUrl = "https://adityauniversity.in/blooddonationbackend"
+  const baseUrl = "https://blood-donation-backend-6126.onrender.com/blooddonationbackend"
 
   // Fetch data function
   const fetchData = () => {

@@ -50,43 +50,43 @@ const Header2 = (props) => {
                         <div className="col-12">
                             <div className="header__wrapper">
                                 <div className="header__logo">
-                                    <Link onClick={ClickHandler} to="/blooddonation/home" className="header__logo__link">
+                                    <Link onClick={ClickHandler} to="/home" className="header__logo__link">
                                         <img src={adityaLogo} height={"60px"} width={"200px"} alt="Aditya" className="header__logo__image" />
                                     </Link>
                                 </div>
                                 <div className="header__menu header__menu--style2">
                                     <nav className="mainMenu">
                                         <ul>
-                                            <li className="dropdown"><Link onClick={ClickHandler} to="/blooddonation/home">Home</Link>
+                                            <li className="dropdown"><Link onClick={ClickHandler} to="/home">Home</Link>
 
                                             </li>
                                             <li className="dropdown">
-                                                <Link onClick={ClickHandler} to="/blooddonation/events">Events</Link>
+                                                <Link onClick={ClickHandler} to="/events">Events</Link>
                                                 <ul className="dropdown_menu dropdown_menu-2">
-                                                    <li className="dropdown_item-1"><Link onClick={ClickHandler} to="/blooddonation/events">Events</Link></li>
-                                                    <li className="dropdown_item-2"><Link onClick={ClickHandler} to="/blooddonation/gallery">Gallery</Link></li>
+                                                    <li className="dropdown_item-1"><Link onClick={ClickHandler} to="/events">Events</Link></li>
+                                                    <li className="dropdown_item-2"><Link onClick={ClickHandler} to="/gallery">Gallery</Link></li>
                                                 </ul>
                                             </li>
 
 
                                             <li className="dropdown">
-                                                <Link onClick={ClickHandler} to="/blooddonation/donation-listing">Donations</Link>
+                                                <Link onClick={ClickHandler} to="/donation-listing">Donations</Link>
                                                 <ul className="dropdown_menu dropdown_menu-2">
-                                                    <li className="dropdown_item-1"><Link onClick={ClickHandler} to="/blooddonation/donation-listing">Donation Process</Link></li>
-                                                    <li className="dropdown_item-2"><Link onClick={ClickHandler} to="/blooddonation/volunteers">Our Volunteers</Link></li>
+                                                    <li className="dropdown_item-1"><Link onClick={ClickHandler} to="/donation-listing">Donation Process</Link></li>
+                                                    <li className="dropdown_item-2"><Link onClick={ClickHandler} to="/volunteers">Our Volunteers</Link></li>
                                                 </ul>
                                             </li>
 
-                                            <li><Link onClick={ClickHandler} to="/blooddonation/live-counts">Live counts</Link></li>
-                                            <li><Link onClick={ClickHandler} to="/blooddonation/stats">Statistics</Link></li>
-                                            <li><Link onClick={ClickHandler} to="/blooddonation/about">About</Link></li>
-                                            <li><Link onClick={ClickHandler} to="/blooddonation/contact">Contact</Link></li>
-                                            <li><Link onClick={ClickHandler} to="/blooddonation/myTeamPage">Team</Link></li>
-                                            <li><Link onClick={ClickHandler} to="/blooddonation/register">Register</Link></li>
+                                            <li><Link onClick={ClickHandler} to="/live-counts">Live counts</Link></li>
+                                            <li><Link onClick={ClickHandler} to="/stats">Statistics</Link></li>
+                                            <li><Link onClick={ClickHandler} to="/about">About</Link></li>
+                                            <li><Link onClick={ClickHandler} to="/contact">Contact</Link></li>
+                                            <li><Link onClick={ClickHandler} to="/myTeamPage">Team</Link></li>
+                                            <li><Link onClick={ClickHandler} to="/register">Register</Link></li>
                                             
                                             {/* <li>
                                             <div style={{ width: "100%", justifyContent: "flex-end", display: "flex" }}>
-                                                <Link onClick={ClickHandler} className="btn btn--styleOne btn--primary it-btn wow animate__fadeInUp animate__animated" data-wow-duration="1200ms" data-wow-delay="500ms" to="/blooddonation/events">
+                                                <Link onClick={ClickHandler} className="btn btn--styleOne btn--primary it-btn wow animate__fadeInUp animate__animated" data-wow-duration="1200ms" data-wow-delay="500ms" to="/events">
                                                     <span className="btn__text">Register</span>
                                                     <i className="fa-solid fa-heart btn__icon"></i>
                                                     <span className="it-btn__inner">
@@ -126,7 +126,7 @@ const Header2 = (props) => {
             {/* header--mobile */}
             <div className="header header--mobile cc-header-menu mean-container position-relative" id="meanmenu">
                 <div className="mean-bar headerBurgerMenu">
-                    <Link onClick={ClickHandler} to="/blooddonation">
+                    <Link onClick={ClickHandler} to="">
                         <img className="mean-bar__logo" alt="Aditya" src= {LogoHome} width="200px" />
                     </Link>
                     <div className="header__right">
@@ -150,7 +150,7 @@ const Header2 = (props) => {
             {/* mobail-left */}
             <div className={`cc cc--slideNav ${mobailActive ? "show" : ""}`}>
                 <div className="cc__logo mb-40">
-                    <Link onClick={ClickHandler} to="/blooddonation">
+                    <Link onClick={ClickHandler} to="">
                         <img className="mean-bar__logo" alt="Aditya" src={LogoHome} height="70px" width="200px" />
                     </Link>
                 </div>
@@ -215,7 +215,7 @@ const Header2 = (props) => {
                 </div>
                 <div className="cc__button">
                     <div className="header__button">
-                        <Link onClick={ClickHandler} className="btn btn--styleOne btn--secondary it-btn" to="/blooddonation/register">
+                        <Link onClick={ClickHandler} className="btn btn--styleOne btn--secondary it-btn" to="/register">
                             <span className="btn__text">Register</span>
                             <i className="fa-solid fa-heart btn__icon"></i>
                             <span className="it-btn__inner">

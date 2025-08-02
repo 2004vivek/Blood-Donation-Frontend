@@ -7,7 +7,7 @@ import LiveCountSlick from "./LiveCountSlick";
 import axios from "axios";
 import { io } from "socket.io-client";
 
-const port = "https://adityauniversity.in/blooddonationbackend"; // Replace with your server URL if needed
+const port = "https://blood-donation-backend-6126.onrender.com/blooddonationbackend"; // Replace with your server URL if needed
 
 const StatisticsPage = (props) => {
   

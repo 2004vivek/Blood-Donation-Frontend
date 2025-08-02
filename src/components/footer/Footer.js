@@ -12,39 +12,39 @@ const ClickHandler = () => {
 const footerData = [
     {
         title: 'Home',
-        link: '/blooddonation/home',
+        link: '/home',
     },
     {
         title: 'Events',
-        link: '/blooddonation/events',
+        link: '/events',
     },
     {
         title: 'Statistics',
-        link: '/blooddonation/stats',
+        link: '/stats',
     },
     {
         title: 'Donations',
-        link: '/blooddonation/donation-listing',
+        link: '/donation-listing',
         submenu: [
             {
                 id: 31,
                 title: 'Donations Process',
-                link: '/blooddonation/donation-listing'
+                link: '/donation-listing'
             },
             {
                 id: 32,
                 title: 'Our Volunteers',
-                link: '/blooddonation/volunteers'
+                link: '/volunteers'
             }
         ]
     },
     {
         title: 'About',
-        link: '/blooddonation/about',
+        link: '/about',
     },
     {
         title: 'Contact',
-        link: '/blooddonation/contact',
+        link: '/contact',
     }
 ];
 

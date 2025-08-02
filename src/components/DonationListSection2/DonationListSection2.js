@@ -146,7 +146,7 @@ const DonationListSection2 = (props) => {
                             </Swiper>
 
                             <div style={{ width: "100%", justifyContent: "flex-end", display: "flex" }}>
-                                <Link onClick={ClickHandler} className="btn btn--styleOne btn--primary it-btn wow animate__fadeInUp animate__animated" data-wow-duration="1200ms" data-wow-delay="500ms" to="/blooddonation/events">
+                                <Link onClick={ClickHandler} className="btn btn--styleOne btn--primary it-btn wow animate__fadeInUp animate__animated" data-wow-duration="1200ms" data-wow-delay="500ms" to="/events">
                                     <span className="btn__text">View more</span>
                                     <i className="fa-solid fa-heart btn__icon"></i>
                                     <span className="it-btn__inner">

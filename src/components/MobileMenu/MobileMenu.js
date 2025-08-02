@@ -8,7 +8,7 @@ const menus = [
     {
         id: 1,
         title: 'Home',
-        link: '/blooddonation/home',
+        link: '/home',
     },
     // {
     //     id: 4,
@@ -19,34 +19,34 @@ const menus = [
     {
         id: 4,
         title: 'Events',
-        link: '/blooddonation/events',
+        link: '/events',
         submenu: [
             {
                 id: 41,
                 title: 'Events',
-                link: '/blooddonation/events'
+                link: '/events'
             },
             {
                 id: 42,
                 title: 'Gallery',
-                link: '/blooddonation/gallery'
+                link: '/gallery'
             }
         ]
     },
     {
         id: 3,
         title: 'Donations',
-        link: '/blooddonation/donation-listing',
+        link: '/donation-listing',
         submenu: [
             {
                 id: 31,
                 title: 'Donations Process',
-                link: '/blooddonation/donation-listing'
+                link: '/donation-listing'
             },
             {
                 id: 32,
                 title: 'Our Volunteers',
-                link: '/blooddonation/volunteers'
+                link: '/volunteers'
             }
         ]
     },
@@ -54,18 +54,18 @@ const menus = [
     {
         id: 8,
         title: 'Live Counts',
-        link: '/blooddonation/live-counts',
+        link: '/live-counts',
     },
 
     {
         id: 5,
         title: 'Statistics',
-        link: '/blooddonation/stats',
+        link: '/stats',
     },
     {
         id: 9,
         title: 'Team',
-        link: '/blooddonation/myTeamPage',
+        link: '/myTeamPage',
     },
     
     
@@ -77,17 +77,17 @@ const menus = [
     {
         id: 2,
         title: 'About',
-        link: '/blooddonation/about',
+        link: '/about',
     },
     {
         id: 7,
         title: 'Contact',
-        link: '/blooddonation/contact',
+        link: '/contact',
     },
     {
         id: 8,
         title: 'Register',
-        link: '/blooddonation/register',
+        link: '/register',
     },
     
 ]
