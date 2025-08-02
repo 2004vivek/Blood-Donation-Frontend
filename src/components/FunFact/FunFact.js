@@ -29,14 +29,14 @@ const FunFactSection = (props) => {
 
     const FunFact = [
         {
-            title: OverviewCounts.NumberOfDonors,
+            title: OverviewCounts.NumberOfDonors || 0,
             subTitle: 'Donors',
             symbol: ' plus',
             des: 'Dedicated individuals contributing to the lifesaving mission of our blood bank.',
             sclass: 'factBlock--one',
         },
         {
-            title: OverviewCounts.NumberOfBloodCamps,
+            title: OverviewCounts.NumberOfBloodCamps || 0,
             subTitle: 'Blood Camps ',
             symbol: '',
             des: 'Strategically located camps facilitating safe and easy blood donations.',
@@ -50,14 +50,14 @@ const FunFactSection = (props) => {
             sclass: 'factBlock--three',
         },
         {
-            title: OverviewCounts.NumberOfVolunteers,
+            title: OverviewCounts.NumberOfVolunteers || 0,
             subTitle: 'Volunteers',
             symbol: '',
             des: 'Every volunteer contributes to our mission of providing lifesaving blood.',
             sclass: 'factBlock--four',
         },
         {
-            title: OverviewCounts.UnitsCollected,
+            title: OverviewCounts.UnitsCollected || 0,
             subTitle: 'Blood Units',
             symbol: '+',
             des: 'Lifesaving blood donations collected to support patients in need.',
@@ -87,7 +87,7 @@ const FunFactSection = (props) => {
                         {FunFact.slice(0, 3).map((funfact, fitem) => (
                             <div className="col-lg-4" key={fitem}>
                                 <div className={`factBlock ${funfact.sclass}`}>
-                                    <h3 className="factBlock__heading"><span className="factBlock__number"><CountUp end={funfact.title} enableScrollSpy /></span><span
+                                    <h3 className="factBlock__heading"><span className="factBlock__number"><CountUp end={Number(funfact.title) || 0} enableScrollSpy /></span><span
                                         className="factBlock__ext">{funfact.symbol}</span>
                                     </h3>
                                     <span className="factBlock__tag">{funfact.subTitle}</span>
@@ -102,7 +102,7 @@ const FunFactSection = (props) => {
                         {FunFact.slice(3, 5).map((funfact, fitem) => (
                             <div className="col-lg-4" key={fitem}>
                                 <div className={`factBlock ${funfact.sclass}`}>
-                                    <h3 className="factBlock__heading"><span className="factBlock__number"><CountUp end={funfact.title} enableScrollSpy /></span><span
+                                    <h3 className="factBlock__heading"><span className="factBlock__number"><CountUp end={Number(funfact.title) || 0} enableScrollSpy /></span><span
                                         className="factBlock__ext">{funfact.symbol}</span>
                                     </h3>
                                     <span className="factBlock__tag">{funfact.subTitle}</span>

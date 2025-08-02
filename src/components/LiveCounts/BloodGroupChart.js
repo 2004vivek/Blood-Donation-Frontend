@@ -1,10 +1,9 @@
 import React, { useState, useEffect } from 'react';
 import { BarChart, Bar, Cell, XAxis, YAxis, CartesianGrid, Tooltip } from 'recharts';
 import axios from 'axios';
-import { io } from 'socket.io-client';
+import { getSocket } from '../../utils/socket';
 
 const port = process.env.REACT_APP_SERVER_PORT; // Ensure this is set correctly
-const socket = io(port); // Connect to the Socket.IO server
 
 const colors = ['#0088FE', '#00C49F', '#FFBB28', '#FF8042', 'red', 'pink', 'blue', 'black'];
 
@@ -48,14 +47,17 @@ export default function BloodGroupChart(props) {
   useEffect(() => {
     fetchDonorData();
 
-    socket.on('new-registration', () => {
-      console.log('New registration detected');
-      fetchDonorData(); // Fetch updated donor data on new registration
-    });
+    const socket = getSocket();
+    if (socket) {
+      socket.on('new-registration', () => {
+        console.log('New registration detected');
+        fetchDonorData(); // Fetch updated donor data on new registration
+      });
 
-    return () => {
-      socket.off('new-registration'); // Cleanup WebSocket listener
-    };
+      return () => {
+        socket.off('new-registration'); // Cleanup WebSocket listener
+      };
+    }
   }, [props.college]); // Re-run when `props.college` changes
 
   return (

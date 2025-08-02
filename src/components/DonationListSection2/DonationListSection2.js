@@ -19,7 +19,7 @@ const DonationListSection2 = (props) => {
     const port = process.env.REACT_APP_SERVER_PORT;
 
 
-    const [Donation, SetDonation] = useState({});
+    const [Donation, SetDonation] = useState([]);
 
     const ClickHandler = () => {
         window.scrollTo(10, 0);
@@ -131,9 +131,9 @@ const DonationListSection2 = (props) => {
                                                             {donation.EventName}
                                                         </Link>
                                                     </h3>
-                                                    {console.log(donation.place)}
+
                                                     <p className="featureBlock__text" style={{ fontWeight: 600, color: "black", marginBottom: "0.2rem" }}>
-                                                        Venue: {donation.Place.join(", ")}
+                                                        Venue: {donation.Place && Array.isArray(donation.Place) ? donation.Place.join(", ") : donation.Place || "Not specified"}
                                                     </p>
                                                     <p className="featureBlock__text" style={{ fontWeight: 600, color: "black" }}>
                                                         Date: {moment(donation.Date).format("DD-MM-YYYY")}
