@@ -76,7 +76,7 @@ const DonationListing = (props) => {
                             <div className="col-12">
                                 <div className="featureTab featureTab--style2">
                                     <div className="filter_elements_wrapper row gx-3">
-                                        {filteredDonation.map((donation, index) => (
+                                        {Array.isArray(filteredDonation) && filteredDonation.map((donation, index) => (
                                             <div className="col-lg-4 col-sm-6 mb-35" key={index}>
                                                 <div className={`featureBlock ${activeIndex === index ? "featureBlock--active" : ""}`}
                                                     onMouseEnter={() => handleMouseEnter(index)} >
@@ -105,7 +105,7 @@ const DonationListing = (props) => {
                                                                 </Link>
                                                             </h3>
                                                             <p className="featureBlock__text" style={{fontWeight: 600, color: "black", marginBottom: "0.2rem"}}>
-                                                                Venue: {donation.Place.join(", ")}
+                                                                Venue: {donation.Place && Array.isArray(donation.Place) ? donation.Place.join(", ") : donation.Place || "Not specified"}
                                                             </p>
                                                             <p className="featureBlock__text" style={{fontWeight: 600, color: "black"}}>
                                                                 Date:{moment(donation.Date).format("DD-MM-YYYY")}

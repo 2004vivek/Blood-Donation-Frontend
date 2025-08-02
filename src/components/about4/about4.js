@@ -35,12 +35,12 @@ const About4 = () => {
     const missionData = [
         {
             name: "Number of Donors",
-            value: OverviewCounts.NumberOfDonors,
+            value: OverviewCounts.NumberOfDonors || 0,
             image: icon3
         },
         {
             name: "No.Of Blood Camps",
-            value: OverviewCounts.NumberOfBloodCamps,
+            value: OverviewCounts.NumberOfBloodCamps || 0,
             image: icon2
         },
         {
@@ -50,14 +50,14 @@ const About4 = () => {
         },
         {
             name: "No.Of Blood Units",
-            value: OverviewCounts.UnitsCollected,
+            value: OverviewCounts.UnitsCollected || 0,
             image: icon4
         }
     ];
 
     const formatValue = (value) => {
         // Extract numeric and suffix portions
-        const numericValue = parseInt(value);
+        const numericValue = parseInt(value) || 0;
         const suffix = typeof value === 'string' ? value.replace(/\d+/, '') : '';
 
         return { numericValue, suffix };
@@ -102,7 +102,7 @@ const About4 = () => {
                                                     </div>
                                                     <div className="missionBlock__content">
                                                         <span className="missionBlock__counter">
-                                                            <CountUp end={numericValue} enableScrollSpy={true} />
+                                                            <CountUp end={numericValue || 0} enableScrollSpy={true} />
                                                             {suffix}
                                                         </span>
                                                         <p className="missionBlock__title">{item.name}</p>

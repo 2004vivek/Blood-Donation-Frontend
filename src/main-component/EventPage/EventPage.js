@@ -24,14 +24,18 @@ const DonationListing = (props) => {
         setActiveFilter(filter);
     }
 
-    const [filteredDonation, setFilteredDonation] = useState({});
+    const [filteredDonation, setFilteredDonation] = useState([]);
 
     useEffect(() => {
         const getEventData = async () => {
-            const resultData = await axios.get(port + "get-events");
-
-            // console.log(resultData);
-            setFilteredDonation(resultData);
+            try {
+                const resultData = await axios.get(port + "get-events");
+                // console.log(resultData);
+                setFilteredDonation(resultData.data || []);
+            } catch (error) {
+                console.error('Error fetching event data:', error);
+                setFilteredDonation([]);
+            }
         }
         getEventData();
       
@@ -79,7 +83,7 @@ const DonationListing = (props) => {
                                         <li className={activeFilter === 'Food' ? 'active' : ''} onClick={() => handleFilterClick('Food')}>Food</li>
                                     </ul>
                                     <div className="filter_elements_wrapper row gx-3">
-                                        {filteredDonation.map((donation, index) => (
+                                        {Array.isArray(filteredDonation) && filteredDonation.map((donation, index) => (
                                             <div className="col-lg-4 col-sm-6 mb-35" key={index}>
                                                 <div className={`featureBlock ${activeIndex === index ? "featureBlock--active" : ""}`}
                                                     onMouseEnter={() => handleMouseEnter(index)} >
